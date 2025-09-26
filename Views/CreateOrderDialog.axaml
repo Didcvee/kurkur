@@ -1,0 +1,40 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        x:Class="kurkur.Views.CreateOrderDialog"
+        Width="400" Height="300"
+        CanResize="False"
+        WindowStartupLocation="CenterOwner"
+        Title="Создать заказ">
+
+    <Border Background="#2B2B2B" Padding="16" CornerRadius="12">
+        <StackPanel Spacing="12">
+
+            <!-- Адрес -->
+            <TextBlock Text="Адрес откуда:" Foreground="White"/>
+            <TextBox x:Name="AddressBoxFrom" IsReadOnly="True"/>
+            
+            <TextBlock Text="Адрес куда:" Foreground="White"/>
+            <TextBox x:Name="AddressBoxTo" IsReadOnly="True"/>
+
+            <!-- Комментарий -->
+            <TextBlock Text="Комментарий:" Foreground="White"/>
+            <TextBox x:Name="CommentBox"/>
+
+            <!-- Кнопки -->
+            <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Spacing="10">
+                <Button Content="Создать"
+                        Width="100"
+                        Background="#007ACC"
+                        Foreground="White"
+                        CornerRadius="8"
+                        Click="Create_Click"/>
+                <Button Content="Отмена"
+                        Width="100"
+                        Background="Gray"
+                        Foreground="White"
+                        CornerRadius="8"
+                        Click="Cancel_Click"/>
+            </StackPanel>
+        </StackPanel>
+    </Border>
+</Window>

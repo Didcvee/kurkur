@@ -1,0 +1,83 @@
+﻿<Window xmlns="https://github.com/avaloniaui"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:mapsui="clr-namespace:Mapsui.UI.Avalonia;assembly=Mapsui.UI.Avalonia"
+        x:Class="kurkur.Views.MainWindow"
+        WindowState="Maximized"
+        Title="Kurkur">
+
+    <Grid>
+        <mapsui:MapControl x:Name="Map"/>
+        
+        <Canvas>
+            
+            <Border Background="#AA2B2B2B"
+                CornerRadius="8"
+                Padding="12"
+                Margin="12"
+                HorizontalAlignment="Left"
+                VerticalAlignment="Top"
+                ZIndex="10">
+            <StackPanel Spacing="8">
+                
+                <StackPanel Orientation="Horizontal" Spacing="6">
+                    <Ellipse Width="14" Height="14" Fill="Orange"/>
+                    <TextBlock Text="Назначен курьер (pickup)" Foreground="White"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Spacing="6">
+                    <Polygon Points="0,14 14,14 7,0" Fill="Orange" Width="14" Height="14"/>
+                    <TextBlock Text="Назначен курьер (delivery)" Foreground="White"/>
+                </StackPanel>
+                
+                <StackPanel Orientation="Horizontal" Spacing="6">
+                    <Ellipse Width="14" Height="14" Fill="Blue"/>
+                    <TextBlock Text="Доставлен (pickup)" Foreground="White"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Spacing="6">
+                    <Polygon Points="0,14 14,14 7,0" Fill="Blue" Width="14" Height="14"/>
+                    <TextBlock Text="Доставлен (delivery)" Foreground="White"/>
+                </StackPanel>
+                
+                <StackPanel Orientation="Horizontal" Spacing="6">
+                    <Ellipse Width="14" Height="14" Fill="Red"/>
+                    <TextBlock Text="Отменён (pickup)" Foreground="White"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Spacing="6">
+                    <Polygon Points="0,14 14,14 7,0" Fill="Red" Width="14" Height="14"/>
+                    <TextBlock Text="Отменён (delivery)" Foreground="White"/>
+                </StackPanel>
+                
+                <StackPanel Orientation="Horizontal" Spacing="6">
+                    <Ellipse Width="14" Height="14" Fill="Green"/>
+                    <TextBlock Text="Свободный курьер" Foreground="White"/>
+                </StackPanel>
+                <StackPanel Orientation="Horizontal" Spacing="6">
+                    <Ellipse Width="16" Height="16" Fill="Orange"/>
+                    <TextBlock Text="Занятой курьер" Foreground="White"/>
+                </StackPanel>
+
+            </StackPanel>
+        </Border>
+            
+            <ComboBox x:Name="BaseMapSelector"
+                      Width="200"
+                      Canvas.Right="20"
+                      Canvas.Top="20"
+                      SelectedIndex="0">
+                <ComboBoxItem Content="OSM Light"/>
+                <ComboBoxItem Content="Carto Dark"/>
+                <ComboBoxItem Content="Esri Satellite"/>
+            </ComboBox>
+            
+            <Button x:Name="CreateOrderButton"
+                    Content="➕ Создать заказ"
+                    Width="160"
+                    Height="40"
+                    Canvas.Left="20"
+                    Canvas.Bottom="20"
+                    Background="#007ACC"
+                    Foreground="White"
+                    CornerRadius="20"
+                    IsEnabled="False"/>
+        </Canvas>
+    </Grid>
+</Window>

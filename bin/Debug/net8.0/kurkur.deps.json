@@ -1,0 +1,2804 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v8.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v8.0": {
+      "kurkur/1.0.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "Avalonia.Desktop": "11.0.13",
+          "Avalonia.Diagnostics": "11.0.13",
+          "Avalonia.Fonts.Inter": "11.0.13",
+          "Avalonia.Skia": "11.0.13",
+          "Avalonia.Themes.Fluent": "11.0.13",
+          "CommunityToolkit.Mvvm": "8.2.0",
+          "HarfBuzzSharp": "7.3.0.3",
+          "IconPacks.Avalonia": "1.2.0",
+          "Mapsui": "4.1.9",
+          "Mapsui.Avalonia": "4.1.9",
+          "Microsoft.Extensions.DependencyInjection": "8.0.1",
+          "Npgsql": "9.0.3",
+          "Npgsql.NetTopologySuite": "9.0.3"
+        },
+        "runtime": {
+          "kurkur.dll": {}
+        }
+      },
+      "Avalonia/11.0.13": {
+        "dependencies": {
+          "Avalonia.BuildServices": "0.0.29",
+          "Avalonia.Remote.Protocol": "11.0.13",
+          "MicroCom.Runtime": "0.11.0",
+          "System.ComponentModel.Annotations": "4.5.0"
+        },
+        "runtime": {
+          "lib/net6.0/Avalonia.Base.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          },
+          "lib/net6.0/Avalonia.Controls.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          },
+          "lib/net6.0/Avalonia.DesignerSupport.dll": {
+            "assemblyVersion": "0.7.0.0",
+            "fileVersion": "0.7.0.0"
+          },
+          "lib/net6.0/Avalonia.Dialogs.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          },
+          "lib/net6.0/Avalonia.Markup.Xaml.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          },
+          "lib/net6.0/Avalonia.Markup.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          },
+          "lib/net6.0/Avalonia.Metal.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          },
+          "lib/net6.0/Avalonia.MicroCom.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          },
+          "lib/net6.0/Avalonia.OpenGL.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          },
+          "lib/net6.0/Avalonia.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          }
+        }
+      },
+      "Avalonia.Angle.Windows.Natives/2.1.0.2023020321": {
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/av_libglesv2.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "2.1.0.0"
+          },
+          "runtimes/win-x64/native/av_libglesv2.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "2.1.0.0"
+          },
+          "runtimes/win-x86/native/av_libglesv2.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "2.1.0.0"
+          }
+        }
+      },
+      "Avalonia.BuildServices/0.0.29": {},
+      "Avalonia.Controls.ColorPicker/11.0.13": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "Avalonia.Remote.Protocol": "11.0.13"
+        },
+        "runtime": {
+          "lib/net6.0/Avalonia.Controls.ColorPicker.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          }
+        }
+      },
+      "Avalonia.Controls.DataGrid/11.0.13": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "Avalonia.Remote.Protocol": "11.0.13"
+        },
+        "runtime": {
+          "lib/net6.0/Avalonia.Controls.DataGrid.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          }
+        }
+      },
+      "Avalonia.Desktop/11.0.13": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "Avalonia.Native": "11.0.13",
+          "Avalonia.Skia": "11.0.13",
+          "Avalonia.Win32": "11.0.13",
+          "Avalonia.X11": "11.0.13"
+        },
+        "runtime": {
+          "lib/net6.0/Avalonia.Desktop.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          }
+        }
+      },
+      "Avalonia.Diagnostics/11.0.13": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "Avalonia.Controls.ColorPicker": "11.0.13",
+          "Avalonia.Controls.DataGrid": "11.0.13",
+          "Avalonia.Themes.Simple": "11.0.13",
+          "Microsoft.CodeAnalysis.CSharp.Scripting": "3.8.0",
+          "Microsoft.CodeAnalysis.Common": "3.8.0"
+        },
+        "runtime": {
+          "lib/net6.0/Avalonia.Diagnostics.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          }
+        }
+      },
+      "Avalonia.Fonts.Inter/11.0.13": {
+        "dependencies": {
+          "Avalonia": "11.0.13"
+        },
+        "runtime": {
+          "lib/net6.0/Avalonia.Fonts.Inter.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          }
+        }
+      },
+      "Avalonia.FreeDesktop/11.0.13": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "Tmds.DBus.Protocol": "0.15.0"
+        },
+        "runtime": {
+          "lib/net6.0/Avalonia.FreeDesktop.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          }
+        }
+      },
+      "Avalonia.Native/11.0.13": {
+        "dependencies": {
+          "Avalonia": "11.0.13"
+        },
+        "runtime": {
+          "lib/net6.0/Avalonia.Native.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          }
+        },
+        "runtimeTargets": {
+          "runtimes/osx/native/libAvaloniaNative.dylib": {
+            "rid": "osx",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Avalonia.ReactiveUI/11.0.7": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "ReactiveUI": "18.3.1",
+          "System.Reactive": "5.0.0"
+        },
+        "runtime": {
+          "lib/net6.0/Avalonia.ReactiveUI.dll": {
+            "assemblyVersion": "11.0.7.0",
+            "fileVersion": "11.0.7.0"
+          }
+        }
+      },
+      "Avalonia.Remote.Protocol/11.0.13": {
+        "runtime": {
+          "lib/net6.0/Avalonia.Remote.Protocol.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          }
+        }
+      },
+      "Avalonia.Skia/11.0.13": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "HarfBuzzSharp": "7.3.0.3",
+          "HarfBuzzSharp.NativeAssets.Linux": "7.3.0",
+          "HarfBuzzSharp.NativeAssets.WebAssembly": "7.3.0.3",
+          "SkiaSharp": "2.88.9",
+          "SkiaSharp.NativeAssets.Linux": "2.88.9",
+          "SkiaSharp.NativeAssets.WebAssembly": "2.88.9"
+        },
+        "runtime": {
+          "lib/net6.0/Avalonia.Skia.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          }
+        }
+      },
+      "Avalonia.Themes.Fluent/11.0.13": {
+        "dependencies": {
+          "Avalonia": "11.0.13"
+        },
+        "runtime": {
+          "lib/net6.0/Avalonia.Themes.Fluent.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          }
+        }
+      },
+      "Avalonia.Themes.Simple/11.0.13": {
+        "dependencies": {
+          "Avalonia": "11.0.13"
+        },
+        "runtime": {
+          "lib/net6.0/Avalonia.Themes.Simple.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          }
+        }
+      },
+      "Avalonia.Win32/11.0.13": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "Avalonia.Angle.Windows.Natives": "2.1.0.2023020321",
+          "System.Numerics.Vectors": "4.5.0"
+        },
+        "runtime": {
+          "lib/net6.0/Avalonia.Win32.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          }
+        }
+      },
+      "Avalonia.X11/11.0.13": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "Avalonia.FreeDesktop": "11.0.13",
+          "Avalonia.Skia": "11.0.13"
+        },
+        "runtime": {
+          "lib/net6.0/Avalonia.X11.dll": {
+            "assemblyVersion": "11.0.13.0",
+            "fileVersion": "11.0.13.0"
+          }
+        }
+      },
+      "BruTile/5.0.6": {
+        "runtime": {
+          "lib/net6.0/BruTile.dll": {
+            "assemblyVersion": "5.0.6.0",
+            "fileVersion": "5.0.6.0"
+          }
+        }
+      },
+      "CommunityToolkit.Mvvm/8.2.0": {
+        "runtime": {
+          "lib/net6.0/CommunityToolkit.Mvvm.dll": {
+            "assemblyVersion": "8.2.0.0",
+            "fileVersion": "8.2.0.1"
+          }
+        }
+      },
+      "DynamicData/7.9.5": {
+        "dependencies": {
+          "System.Reactive": "5.0.0"
+        },
+        "runtime": {
+          "lib/net6.0/DynamicData.dll": {
+            "assemblyVersion": "7.9.0.0",
+            "fileVersion": "7.9.5.54039"
+          }
+        }
+      },
+      "ExCSS/4.2.3": {
+        "runtime": {
+          "lib/net7.0/ExCSS.dll": {
+            "assemblyVersion": "4.2.3.0",
+            "fileVersion": "4.2.3.0"
+          }
+        }
+      },
+      "HarfBuzzSharp/7.3.0.3": {
+        "dependencies": {
+          "HarfBuzzSharp.NativeAssets.Win32": "7.3.0.3",
+          "HarfBuzzSharp.NativeAssets.macOS": "7.3.0.3"
+        },
+        "runtime": {
+          "lib/net6.0/HarfBuzzSharp.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "7.3.0.3"
+          }
+        }
+      },
+      "HarfBuzzSharp.NativeAssets.Linux/7.3.0": {
+        "dependencies": {
+          "HarfBuzzSharp": "7.3.0.3"
+        },
+        "runtimeTargets": {
+          "runtimes/linux-arm/native/libHarfBuzzSharp.so": {
+            "rid": "linux-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-arm64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-x64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-musl-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x64/native/libHarfBuzzSharp.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "HarfBuzzSharp.NativeAssets.macOS/7.3.0.3": {
+        "runtimeTargets": {
+          "runtimes/osx/native/libHarfBuzzSharp.dylib": {
+            "rid": "osx",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "HarfBuzzSharp.NativeAssets.WebAssembly/7.3.0.3": {},
+      "HarfBuzzSharp.NativeAssets.Win32/7.3.0.3": {
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/libHarfBuzzSharp.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/libHarfBuzzSharp.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/libHarfBuzzSharp.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.BootstrapIcons": "1.2.0",
+          "IconPacks.Avalonia.BoxIcons": "1.2.0",
+          "IconPacks.Avalonia.CircumIcons": "1.2.0",
+          "IconPacks.Avalonia.Codicons": "1.2.0",
+          "IconPacks.Avalonia.Coolicons": "1.2.0",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "IconPacks.Avalonia.Entypo": "1.2.0",
+          "IconPacks.Avalonia.EvaIcons": "1.2.0",
+          "IconPacks.Avalonia.FeatherIcons": "1.2.0",
+          "IconPacks.Avalonia.FileIcons": "1.2.0",
+          "IconPacks.Avalonia.FontAwesome": "1.2.0",
+          "IconPacks.Avalonia.FontAwesome5": "1.2.0",
+          "IconPacks.Avalonia.FontAwesome6": "1.2.0",
+          "IconPacks.Avalonia.Fontaudio": "1.2.0",
+          "IconPacks.Avalonia.Fontisto": "1.2.0",
+          "IconPacks.Avalonia.ForkAwesome": "1.2.0",
+          "IconPacks.Avalonia.GameIcons": "1.2.0",
+          "IconPacks.Avalonia.Ionicons": "1.2.0",
+          "IconPacks.Avalonia.JamIcons": "1.2.0",
+          "IconPacks.Avalonia.KeyruneIcons": "1.2.0",
+          "IconPacks.Avalonia.Lucide": "1.2.0",
+          "IconPacks.Avalonia.Material": "1.2.0",
+          "IconPacks.Avalonia.MaterialDesign": "1.2.0",
+          "IconPacks.Avalonia.MaterialLight": "1.2.0",
+          "IconPacks.Avalonia.MemoryIcons": "1.2.0",
+          "IconPacks.Avalonia.Microns": "1.2.0",
+          "IconPacks.Avalonia.MingCuteIcons": "1.2.0",
+          "IconPacks.Avalonia.Modern": "1.2.0",
+          "IconPacks.Avalonia.MynaUIIcons": "1.2.0",
+          "IconPacks.Avalonia.Octicons": "1.2.0",
+          "IconPacks.Avalonia.PhosphorIcons": "1.2.0",
+          "IconPacks.Avalonia.PicolIcons": "1.2.0",
+          "IconPacks.Avalonia.PixelartIcons": "1.2.0",
+          "IconPacks.Avalonia.RPGAwesome": "1.2.0",
+          "IconPacks.Avalonia.RadixIcons": "1.2.0",
+          "IconPacks.Avalonia.RemixIcon": "1.2.0",
+          "IconPacks.Avalonia.SimpleIcons": "1.2.0",
+          "IconPacks.Avalonia.Typicons": "1.2.0",
+          "IconPacks.Avalonia.Unicons": "1.2.0",
+          "IconPacks.Avalonia.VaadinIcons": "1.2.0",
+          "IconPacks.Avalonia.WeatherIcons": "1.2.0",
+          "IconPacks.Avalonia.Zondicons": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.BootstrapIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.BootstrapIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.BoxIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.BoxIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.CircumIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.CircumIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.Codicons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.Codicons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.Coolicons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.Coolicons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.Core/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.Core.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.Entypo/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.Entypo.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.EvaIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.EvaIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.FeatherIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.FeatherIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.FileIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.FileIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.Fontaudio/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.Fontaudio.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.FontAwesome/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.FontAwesome.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.FontAwesome5/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.FontAwesome5.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.FontAwesome6/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.FontAwesome6.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.Fontisto/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.Fontisto.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.ForkAwesome/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.ForkAwesome.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.GameIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.GameIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.Ionicons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.Ionicons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.JamIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.JamIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.KeyruneIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.KeyruneIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.Lucide/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.Lucide.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.Material/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.Material.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.MaterialDesign/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.MaterialDesign.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.MaterialLight/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.MaterialLight.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.MemoryIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.MemoryIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.Microns/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.Microns.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.MingCuteIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.MingCuteIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.Modern/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.Modern.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.MynaUIIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.MynaUIIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.Octicons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.Octicons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.PhosphorIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.PhosphorIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.PicolIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.PicolIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.PixelartIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.PixelartIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.RadixIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.RadixIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.RemixIcon/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.RemixIcon.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.RPGAwesome/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.RPGAwesome.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.SimpleIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.SimpleIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.Typicons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.Typicons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.Unicons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.Unicons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.VaadinIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.VaadinIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.WeatherIcons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.WeatherIcons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "IconPacks.Avalonia.Zondicons/1.2.0": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "IconPacks.Avalonia.Core": "1.2.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/net8.0/IconPacks.Avalonia.Zondicons.dll": {
+            "assemblyVersion": "1.0.0.0",
+            "fileVersion": "1.2.0.0"
+          }
+        }
+      },
+      "Mapsui/4.1.9": {
+        "runtime": {
+          "lib/net6.0/Mapsui.dll": {
+            "assemblyVersion": "4.1.9.0",
+            "fileVersion": "4.1.9.0"
+          }
+        }
+      },
+      "Mapsui.Avalonia/4.1.9": {
+        "dependencies": {
+          "Avalonia": "11.0.13",
+          "Avalonia.ReactiveUI": "11.0.7",
+          "Avalonia.Skia": "11.0.13",
+          "BruTile": "5.0.6",
+          "HarfBuzzSharp": "7.3.0.3",
+          "HarfBuzzSharp.NativeAssets.WebAssembly": "7.3.0.3",
+          "Mapsui": "4.1.9",
+          "Mapsui.Rendering.Skia": "4.1.9",
+          "Mapsui.Tiling": "4.1.9",
+          "NetTopologySuite": "2.5.0",
+          "NetTopologySuite.IO.GeoJSON4STJ": "4.0.0",
+          "SkiaSharp": "2.88.9",
+          "SkiaSharp.HarfBuzz": "2.88.9",
+          "SkiaSharp.NativeAssets.Linux": "2.88.9",
+          "SkiaSharp.NativeAssets.WebAssembly": "2.88.9",
+          "Svg.Skia": "1.0.0.3",
+          "System.Memory": "4.5.5",
+          "Topten.RichTextKit": "0.4.166"
+        },
+        "runtime": {
+          "lib/net8.0/Mapsui.UI.Avalonia.dll": {
+            "assemblyVersion": "4.1.9.0",
+            "fileVersion": "4.1.9.0"
+          }
+        }
+      },
+      "Mapsui.Nts/4.1.9": {
+        "dependencies": {
+          "Mapsui": "4.1.9",
+          "NetTopologySuite": "2.5.0",
+          "NetTopologySuite.IO.GeoJSON4STJ": "4.0.0",
+          "System.Memory": "4.5.5"
+        },
+        "runtime": {
+          "lib/net6.0/Mapsui.Nts.dll": {
+            "assemblyVersion": "4.1.9.0",
+            "fileVersion": "4.1.9.0"
+          }
+        }
+      },
+      "Mapsui.Rendering.Skia/4.1.9": {
+        "dependencies": {
+          "HarfBuzzSharp": "7.3.0.3",
+          "Mapsui": "4.1.9",
+          "Mapsui.Nts": "4.1.9",
+          "NetTopologySuite": "2.5.0",
+          "NetTopologySuite.IO.GeoJSON4STJ": "4.0.0",
+          "SkiaSharp": "2.88.9",
+          "SkiaSharp.HarfBuzz": "2.88.9",
+          "SkiaSharp.NativeAssets.Linux": "2.88.9",
+          "Svg.Skia": "1.0.0.3",
+          "System.Memory": "4.5.5",
+          "Topten.RichTextKit": "0.4.166"
+        },
+        "runtime": {
+          "lib/net6.0/Mapsui.Rendering.Skia.dll": {
+            "assemblyVersion": "4.1.9.0",
+            "fileVersion": "4.1.9.0"
+          }
+        }
+      },
+      "Mapsui.Tiling/4.1.9": {
+        "dependencies": {
+          "BruTile": "5.0.6",
+          "Mapsui": "4.1.9"
+        },
+        "runtime": {
+          "lib/net6.0/Mapsui.Tiling.dll": {
+            "assemblyVersion": "4.1.9.0",
+            "fileVersion": "4.1.9.0"
+          }
+        }
+      },
+      "MicroCom.Runtime/0.11.0": {
+        "runtime": {
+          "lib/net5.0/MicroCom.Runtime.dll": {
+            "assemblyVersion": "0.11.0.0",
+            "fileVersion": "0.11.0.0"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.Analyzers/3.0.0": {},
+      "Microsoft.CodeAnalysis.Common/3.8.0": {
+        "dependencies": {
+          "Microsoft.CodeAnalysis.Analyzers": "3.0.0",
+          "System.Collections.Immutable": "5.0.0",
+          "System.Memory": "4.5.5",
+          "System.Reflection.Metadata": "5.0.0",
+          "System.Runtime.CompilerServices.Unsafe": "4.7.1",
+          "System.Text.Encoding.CodePages": "4.5.1",
+          "System.Threading.Tasks.Extensions": "4.5.4"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/Microsoft.CodeAnalysis.dll": {
+            "assemblyVersion": "3.8.0.0",
+            "fileVersion": "3.800.20.56202"
+          }
+        },
+        "resources": {
+          "lib/netcoreapp3.1/cs/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/netcoreapp3.1/de/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "de"
+          },
+          "lib/netcoreapp3.1/es/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "es"
+          },
+          "lib/netcoreapp3.1/fr/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/netcoreapp3.1/it/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "it"
+          },
+          "lib/netcoreapp3.1/ja/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/netcoreapp3.1/ko/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/netcoreapp3.1/pl/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/netcoreapp3.1/pt-BR/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/netcoreapp3.1/ru/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/netcoreapp3.1/tr/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/netcoreapp3.1/zh-Hans/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/netcoreapp3.1/zh-Hant/Microsoft.CodeAnalysis.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.CSharp/3.8.0": {
+        "dependencies": {
+          "Microsoft.CodeAnalysis.Common": "3.8.0"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/Microsoft.CodeAnalysis.CSharp.dll": {
+            "assemblyVersion": "3.8.0.0",
+            "fileVersion": "3.800.20.56202"
+          }
+        },
+        "resources": {
+          "lib/netcoreapp3.1/cs/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/netcoreapp3.1/de/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "de"
+          },
+          "lib/netcoreapp3.1/es/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "es"
+          },
+          "lib/netcoreapp3.1/fr/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/netcoreapp3.1/it/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "it"
+          },
+          "lib/netcoreapp3.1/ja/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/netcoreapp3.1/ko/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/netcoreapp3.1/pl/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/netcoreapp3.1/pt-BR/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/netcoreapp3.1/ru/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/netcoreapp3.1/tr/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/netcoreapp3.1/zh-Hans/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/netcoreapp3.1/zh-Hant/Microsoft.CodeAnalysis.CSharp.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.CSharp.Scripting/3.8.0": {
+        "dependencies": {
+          "Microsoft.CSharp": "4.3.0",
+          "Microsoft.CodeAnalysis.CSharp": "3.8.0",
+          "Microsoft.CodeAnalysis.Common": "3.8.0",
+          "Microsoft.CodeAnalysis.Scripting.Common": "3.8.0"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/Microsoft.CodeAnalysis.CSharp.Scripting.dll": {
+            "assemblyVersion": "3.8.0.0",
+            "fileVersion": "3.800.20.56202"
+          }
+        },
+        "resources": {
+          "lib/netcoreapp3.1/cs/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/netcoreapp3.1/de/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "de"
+          },
+          "lib/netcoreapp3.1/es/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "es"
+          },
+          "lib/netcoreapp3.1/fr/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/netcoreapp3.1/it/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "it"
+          },
+          "lib/netcoreapp3.1/ja/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/netcoreapp3.1/ko/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/netcoreapp3.1/pl/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/netcoreapp3.1/pt-BR/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/netcoreapp3.1/ru/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/netcoreapp3.1/tr/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/netcoreapp3.1/zh-Hans/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/netcoreapp3.1/zh-Hant/Microsoft.CodeAnalysis.CSharp.Scripting.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CodeAnalysis.Scripting.Common/3.8.0": {
+        "dependencies": {
+          "Microsoft.CodeAnalysis.Common": "3.8.0"
+        },
+        "runtime": {
+          "lib/netcoreapp3.1/Microsoft.CodeAnalysis.Scripting.dll": {
+            "assemblyVersion": "3.8.0.0",
+            "fileVersion": "3.800.20.56202"
+          }
+        },
+        "resources": {
+          "lib/netcoreapp3.1/cs/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "cs"
+          },
+          "lib/netcoreapp3.1/de/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "de"
+          },
+          "lib/netcoreapp3.1/es/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "es"
+          },
+          "lib/netcoreapp3.1/fr/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "fr"
+          },
+          "lib/netcoreapp3.1/it/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "it"
+          },
+          "lib/netcoreapp3.1/ja/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "ja"
+          },
+          "lib/netcoreapp3.1/ko/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "ko"
+          },
+          "lib/netcoreapp3.1/pl/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "pl"
+          },
+          "lib/netcoreapp3.1/pt-BR/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "pt-BR"
+          },
+          "lib/netcoreapp3.1/ru/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "ru"
+          },
+          "lib/netcoreapp3.1/tr/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "tr"
+          },
+          "lib/netcoreapp3.1/zh-Hans/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "zh-Hans"
+          },
+          "lib/netcoreapp3.1/zh-Hant/Microsoft.CodeAnalysis.Scripting.resources.dll": {
+            "locale": "zh-Hant"
+          }
+        }
+      },
+      "Microsoft.CSharp/4.3.0": {
+        "dependencies": {
+          "System.Collections": "4.3.0",
+          "System.Diagnostics.Debug": "4.3.0",
+          "System.Dynamic.Runtime": "4.3.0",
+          "System.Globalization": "4.3.0",
+          "System.Linq": "4.3.0",
+          "System.Linq.Expressions": "4.3.0",
+          "System.ObjectModel": "4.3.0",
+          "System.Reflection": "4.3.0",
+          "System.Reflection.Extensions": "4.3.0",
+          "System.Reflection.Primitives": "4.3.0",
+          "System.Reflection.TypeExtensions": "4.3.0",
+          "System.Resources.ResourceManager": "4.3.0",
+          "System.Runtime": "4.3.0",
+          "System.Runtime.Extensions": "4.3.0",
+          "System.Runtime.InteropServices": "4.3.0",
+          "System.Threading": "4.3.0"
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection/8.0.1": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.2": {
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.DependencyInjection.Abstractions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "Microsoft.Extensions.Logging.Abstractions/8.0.2": {
+        "dependencies": {
+          "Microsoft.Extensions.DependencyInjection.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Microsoft.Extensions.Logging.Abstractions.dll": {
+            "assemblyVersion": "8.0.0.0",
+            "fileVersion": "8.0.1024.46610"
+          }
+        }
+      },
+      "Microsoft.NETCore.Platforms/2.1.2": {},
+      "Microsoft.NETCore.Targets/1.1.0": {},
+      "NetTopologySuite/2.5.0": {
+        "dependencies": {
+          "System.Memory": "4.5.5"
+        },
+        "runtime": {
+          "lib/netstandard2.0/NetTopologySuite.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
+      "NetTopologySuite.Features/2.1.0": {
+        "dependencies": {
+          "NetTopologySuite": "2.5.0"
+        },
+        "runtime": {
+          "lib/netstandard2.0/NetTopologySuite.Features.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
+      "NetTopologySuite.IO.GeoJSON4STJ/4.0.0": {
+        "dependencies": {
+          "NetTopologySuite": "2.5.0",
+          "NetTopologySuite.Features": "2.1.0",
+          "System.Text.Json": "8.0.5"
+        },
+        "runtime": {
+          "lib/netstandard2.0/NetTopologySuite.IO.GeoJSON4STJ.dll": {
+            "assemblyVersion": "4.0.0.0",
+            "fileVersion": "4.0.0.0"
+          }
+        }
+      },
+      "NetTopologySuite.IO.PostGis/2.1.0": {
+        "dependencies": {
+          "NetTopologySuite": "2.5.0"
+        },
+        "runtime": {
+          "lib/netstandard2.1/NetTopologySuite.IO.PostGis.dll": {
+            "assemblyVersion": "2.0.0.0",
+            "fileVersion": "2.0.0.0"
+          }
+        }
+      },
+      "Npgsql/9.0.3": {
+        "dependencies": {
+          "Microsoft.Extensions.Logging.Abstractions": "8.0.2"
+        },
+        "runtime": {
+          "lib/net8.0/Npgsql.dll": {
+            "assemblyVersion": "9.0.3.0",
+            "fileVersion": "9.0.3.0"
+          }
+        }
+      },
+      "Npgsql.NetTopologySuite/9.0.3": {
+        "dependencies": {
+          "NetTopologySuite": "2.5.0",
+          "NetTopologySuite.IO.PostGis": "2.1.0",
+          "Npgsql": "9.0.3"
+        },
+        "runtime": {
+          "lib/net6.0/Npgsql.NetTopologySuite.dll": {
+            "assemblyVersion": "9.0.3.0",
+            "fileVersion": "9.0.3.0"
+          }
+        }
+      },
+      "ReactiveUI/18.3.1": {
+        "dependencies": {
+          "DynamicData": "7.9.5",
+          "Splat": "14.4.1"
+        },
+        "runtime": {
+          "lib/net6.0/ReactiveUI.dll": {
+            "assemblyVersion": "18.3.0.0",
+            "fileVersion": "18.3.1.49589"
+          }
+        }
+      },
+      "ShimSkiaSharp/1.0.0.3": {
+        "runtime": {
+          "lib/net6.0/ShimSkiaSharp.dll": {
+            "assemblyVersion": "1.0.0.3",
+            "fileVersion": "1.0.0.3"
+          }
+        }
+      },
+      "SkiaSharp/2.88.9": {
+        "dependencies": {
+          "SkiaSharp.NativeAssets.Win32": "2.88.9",
+          "SkiaSharp.NativeAssets.macOS": "2.88.9"
+        },
+        "runtime": {
+          "lib/net6.0/SkiaSharp.dll": {
+            "assemblyVersion": "2.88.0.0",
+            "fileVersion": "2.88.9.0"
+          }
+        }
+      },
+      "SkiaSharp.HarfBuzz/2.88.9": {
+        "dependencies": {
+          "HarfBuzzSharp": "7.3.0.3",
+          "SkiaSharp": "2.88.9"
+        },
+        "runtime": {
+          "lib/net6.0/SkiaSharp.HarfBuzz.dll": {
+            "assemblyVersion": "2.88.0.0",
+            "fileVersion": "2.88.9.0"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.Linux/2.88.9": {
+        "dependencies": {
+          "SkiaSharp": "2.88.9"
+        },
+        "runtimeTargets": {
+          "runtimes/linux-arm/native/libSkiaSharp.so": {
+            "rid": "linux-arm",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-arm64/native/libSkiaSharp.so": {
+            "rid": "linux-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-musl-x64/native/libSkiaSharp.so": {
+            "rid": "linux-musl-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/linux-x64/native/libSkiaSharp.so": {
+            "rid": "linux-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.macOS/2.88.9": {
+        "runtimeTargets": {
+          "runtimes/osx/native/libSkiaSharp.dylib": {
+            "rid": "osx",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "SkiaSharp.NativeAssets.WebAssembly/2.88.9": {},
+      "SkiaSharp.NativeAssets.Win32/2.88.9": {
+        "runtimeTargets": {
+          "runtimes/win-arm64/native/libSkiaSharp.dll": {
+            "rid": "win-arm64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x64/native/libSkiaSharp.dll": {
+            "rid": "win-x64",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          },
+          "runtimes/win-x86/native/libSkiaSharp.dll": {
+            "rid": "win-x86",
+            "assetType": "native",
+            "fileVersion": "0.0.0.0"
+          }
+        }
+      },
+      "Splat/14.4.1": {
+        "runtime": {
+          "lib/net6.0/Splat.dll": {
+            "assemblyVersion": "14.4.0.0",
+            "fileVersion": "14.4.1.53869"
+          }
+        }
+      },
+      "Svg.Custom/1.0.0.3": {
+        "dependencies": {
+          "ExCSS": "4.2.3"
+        },
+        "runtime": {
+          "lib/net6.0/Svg.Custom.dll": {
+            "assemblyVersion": "1.0.0.3",
+            "fileVersion": "1.0.0.3"
+          }
+        }
+      },
+      "Svg.Model/1.0.0.3": {
+        "dependencies": {
+          "ShimSkiaSharp": "1.0.0.3",
+          "Svg.Custom": "1.0.0.3"
+        },
+        "runtime": {
+          "lib/net6.0/Svg.Model.dll": {
+            "assemblyVersion": "1.0.0.3",
+            "fileVersion": "1.0.0.3"
+          }
+        }
+      },
+      "Svg.Skia/1.0.0.3": {
+        "dependencies": {
+          "SkiaSharp": "2.88.9",
+          "SkiaSharp.HarfBuzz": "2.88.9",
+          "Svg.Custom": "1.0.0.3",
+          "Svg.Model": "1.0.0.3"
+        },
+        "runtime": {
+          "lib/net6.0/Svg.Skia.dll": {
+            "assemblyVersion": "1.0.0.3",
+            "fileVersion": "1.0.0.3"
+          }
+        }
+      },
+      "System.Collections/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "2.1.2",
+          "Microsoft.NETCore.Targets": "1.1.0",
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "System.Collections.Immutable/5.0.0": {},
+      "System.ComponentModel.Annotations/4.5.0": {},
+      "System.Diagnostics.Debug/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "2.1.2",
+          "Microsoft.NETCore.Targets": "1.1.0",
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "System.Dynamic.Runtime/4.3.0": {
+        "dependencies": {
+          "System.Collections": "4.3.0",
+          "System.Diagnostics.Debug": "4.3.0",
+          "System.Linq": "4.3.0",
+          "System.Linq.Expressions": "4.3.0",
+          "System.ObjectModel": "4.3.0",
+          "System.Reflection": "4.3.0",
+          "System.Reflection.Emit": "4.3.0",
+          "System.Reflection.Emit.ILGeneration": "4.3.0",
+          "System.Reflection.Primitives": "4.3.0",
+          "System.Reflection.TypeExtensions": "4.3.0",
+          "System.Resources.ResourceManager": "4.3.0",
+          "System.Runtime": "4.3.0",
+          "System.Runtime.Extensions": "4.3.0",
+          "System.Threading": "4.3.0"
+        }
+      },
+      "System.Globalization/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "2.1.2",
+          "Microsoft.NETCore.Targets": "1.1.0",
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "System.IO/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "2.1.2",
+          "Microsoft.NETCore.Targets": "1.1.0",
+          "System.Runtime": "4.3.0",
+          "System.Text.Encoding": "4.3.0",
+          "System.Threading.Tasks": "4.3.0"
+        }
+      },
+      "System.IO.Pipelines/6.0.0": {
+        "runtime": {
+          "lib/net6.0/System.IO.Pipelines.dll": {
+            "assemblyVersion": "6.0.0.0",
+            "fileVersion": "6.0.21.52210"
+          }
+        }
+      },
+      "System.Linq/4.3.0": {
+        "dependencies": {
+          "System.Collections": "4.3.0",
+          "System.Diagnostics.Debug": "4.3.0",
+          "System.Resources.ResourceManager": "4.3.0",
+          "System.Runtime": "4.3.0",
+          "System.Runtime.Extensions": "4.3.0"
+        }
+      },
+      "System.Linq.Expressions/4.3.0": {
+        "dependencies": {
+          "System.Collections": "4.3.0",
+          "System.Diagnostics.Debug": "4.3.0",
+          "System.Globalization": "4.3.0",
+          "System.IO": "4.3.0",
+          "System.Linq": "4.3.0",
+          "System.ObjectModel": "4.3.0",
+          "System.Reflection": "4.3.0",
+          "System.Reflection.Emit": "4.3.0",
+          "System.Reflection.Emit.ILGeneration": "4.3.0",
+          "System.Reflection.Emit.Lightweight": "4.3.0",
+          "System.Reflection.Extensions": "4.3.0",
+          "System.Reflection.Primitives": "4.3.0",
+          "System.Reflection.TypeExtensions": "4.3.0",
+          "System.Resources.ResourceManager": "4.3.0",
+          "System.Runtime": "4.3.0",
+          "System.Runtime.Extensions": "4.3.0",
+          "System.Threading": "4.3.0"
+        }
+      },
+      "System.Memory/4.5.5": {},
+      "System.Numerics.Vectors/4.5.0": {},
+      "System.ObjectModel/4.3.0": {
+        "dependencies": {
+          "System.Collections": "4.3.0",
+          "System.Diagnostics.Debug": "4.3.0",
+          "System.Resources.ResourceManager": "4.3.0",
+          "System.Runtime": "4.3.0",
+          "System.Threading": "4.3.0"
+        }
+      },
+      "System.Reactive/5.0.0": {
+        "runtime": {
+          "lib/net5.0/System.Reactive.dll": {
+            "assemblyVersion": "5.0.0.0",
+            "fileVersion": "5.0.0.1"
+          }
+        }
+      },
+      "System.Reflection/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "2.1.2",
+          "Microsoft.NETCore.Targets": "1.1.0",
+          "System.IO": "4.3.0",
+          "System.Reflection.Primitives": "4.3.0",
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "System.Reflection.Emit/4.3.0": {
+        "dependencies": {
+          "System.IO": "4.3.0",
+          "System.Reflection": "4.3.0",
+          "System.Reflection.Emit.ILGeneration": "4.3.0",
+          "System.Reflection.Primitives": "4.3.0",
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "System.Reflection.Emit.ILGeneration/4.3.0": {
+        "dependencies": {
+          "System.Reflection": "4.3.0",
+          "System.Reflection.Primitives": "4.3.0",
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "System.Reflection.Emit.Lightweight/4.3.0": {
+        "dependencies": {
+          "System.Reflection": "4.3.0",
+          "System.Reflection.Emit.ILGeneration": "4.3.0",
+          "System.Reflection.Primitives": "4.3.0",
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "System.Reflection.Extensions/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "2.1.2",
+          "Microsoft.NETCore.Targets": "1.1.0",
+          "System.Reflection": "4.3.0",
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "System.Reflection.Metadata/5.0.0": {},
+      "System.Reflection.Primitives/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "2.1.2",
+          "Microsoft.NETCore.Targets": "1.1.0",
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "System.Reflection.TypeExtensions/4.3.0": {
+        "dependencies": {
+          "System.Reflection": "4.3.0",
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "System.Resources.ResourceManager/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "2.1.2",
+          "Microsoft.NETCore.Targets": "1.1.0",
+          "System.Globalization": "4.3.0",
+          "System.Reflection": "4.3.0",
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "System.Runtime/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "2.1.2",
+          "Microsoft.NETCore.Targets": "1.1.0"
+        }
+      },
+      "System.Runtime.CompilerServices.Unsafe/4.7.1": {},
+      "System.Runtime.Extensions/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "2.1.2",
+          "Microsoft.NETCore.Targets": "1.1.0",
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "System.Runtime.Handles/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "2.1.2",
+          "Microsoft.NETCore.Targets": "1.1.0",
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "System.Runtime.InteropServices/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "2.1.2",
+          "Microsoft.NETCore.Targets": "1.1.0",
+          "System.Reflection": "4.3.0",
+          "System.Reflection.Primitives": "4.3.0",
+          "System.Runtime": "4.3.0",
+          "System.Runtime.Handles": "4.3.0"
+        }
+      },
+      "System.Text.Encoding/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "2.1.2",
+          "Microsoft.NETCore.Targets": "1.1.0",
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "System.Text.Encoding.CodePages/4.5.1": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "2.1.2",
+          "System.Runtime.CompilerServices.Unsafe": "4.7.1"
+        }
+      },
+      "System.Text.Json/8.0.5": {},
+      "System.Threading/4.3.0": {
+        "dependencies": {
+          "System.Runtime": "4.3.0",
+          "System.Threading.Tasks": "4.3.0"
+        }
+      },
+      "System.Threading.Tasks/4.3.0": {
+        "dependencies": {
+          "Microsoft.NETCore.Platforms": "2.1.2",
+          "Microsoft.NETCore.Targets": "1.1.0",
+          "System.Runtime": "4.3.0"
+        }
+      },
+      "System.Threading.Tasks.Extensions/4.5.4": {},
+      "Tmds.DBus.Protocol/0.15.0": {
+        "dependencies": {
+          "System.IO.Pipelines": "6.0.0"
+        },
+        "runtime": {
+          "lib/net6.0/Tmds.DBus.Protocol.dll": {
+            "assemblyVersion": "0.15.0.0",
+            "fileVersion": "0.15.0.0"
+          }
+        }
+      },
+      "Topten.RichTextKit/0.4.166": {
+        "dependencies": {
+          "HarfBuzzSharp.NativeAssets.Linux": "7.3.0",
+          "SkiaSharp": "2.88.9",
+          "SkiaSharp.HarfBuzz": "2.88.9",
+          "SkiaSharp.NativeAssets.Linux": "2.88.9"
+        },
+        "runtime": {
+          "lib/net5.0/Topten.RichTextKit.dll": {
+            "assemblyVersion": "0.4.166.0",
+            "fileVersion": "0.4.166.0"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "kurkur/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    },
+    "Avalonia/11.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-b8P9qb+03TipuUJLVok8sGEPs9wls/DoLbECNX+p1vSsbPu313E2ZRt4pZTnZZ9zak0ZjczMp0UWcoFL/Gpq7A==",
+      "path": "avalonia/11.0.13",
+      "hashPath": "avalonia.11.0.13.nupkg.sha512"
+    },
+    "Avalonia.Angle.Windows.Natives/2.1.0.2023020321": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Zlkkb8ipxrxNWVPCJgMO19fpcpYPP+bpOQ+jPtCFj8v+TzVvPdnGHuyv9IMvSHhhMfEpps4m4hjaP4FORQYVAA==",
+      "path": "avalonia.angle.windows.natives/2.1.0.2023020321",
+      "hashPath": "avalonia.angle.windows.natives.2.1.0.2023020321.nupkg.sha512"
+    },
+    "Avalonia.BuildServices/0.0.29": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-U4eJLQdoDNHXtEba7MZUCwrBErBTxFp6sUewXBOdAhU0Kwzwaa/EKFcYm8kpcysjzKtfB4S0S9n0uxKZFz/ikw==",
+      "path": "avalonia.buildservices/0.0.29",
+      "hashPath": "avalonia.buildservices.0.0.29.nupkg.sha512"
+    },
+    "Avalonia.Controls.ColorPicker/11.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BN1qLsN/CWqzSg2K26FJ9Day+xC8PDvhvTzCEECAeK6JV97MXvvX8Doz5CVFsoVhBMAqRm1gvXF0hTvrD+pwkw==",
+      "path": "avalonia.controls.colorpicker/11.0.13",
+      "hashPath": "avalonia.controls.colorpicker.11.0.13.nupkg.sha512"
+    },
+    "Avalonia.Controls.DataGrid/11.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OZoExbWgbw3YyEbnL2J2G7VQcsI73dUppkfngSxQiesYsiGjuRl5O/XscipxF/3IsTEaZylDrvp57jiWSEtjaQ==",
+      "path": "avalonia.controls.datagrid/11.0.13",
+      "hashPath": "avalonia.controls.datagrid.11.0.13.nupkg.sha512"
+    },
+    "Avalonia.Desktop/11.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ekd+wv37yk1u4p+xiaGDzA4t03Nf1gut3hnL6U7tnPGvnfd4R//xXlGcfIx603G2VMSwrwlSlnW7fsSpHT3QnQ==",
+      "path": "avalonia.desktop/11.0.13",
+      "hashPath": "avalonia.desktop.11.0.13.nupkg.sha512"
+    },
+    "Avalonia.Diagnostics/11.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+o6bo2/2asN5zpvaFOEX3+KzbUsOzDPt8wqFywHd4j7THwdyzM/L3FV2Pi7Ah5LDZGVMKTUHuMruur9KOUwyIg==",
+      "path": "avalonia.diagnostics/11.0.13",
+      "hashPath": "avalonia.diagnostics.11.0.13.nupkg.sha512"
+    },
+    "Avalonia.Fonts.Inter/11.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-FVgbG0+wobISuSqFlqKasyMb5OHZ9OgbV5a86gHKPZfO/Ix1gFBk/grHlXWVjq1yvLUK6tcI2SiQpvWoo+pfxQ==",
+      "path": "avalonia.fonts.inter/11.0.13",
+      "hashPath": "avalonia.fonts.inter.11.0.13.nupkg.sha512"
+    },
+    "Avalonia.FreeDesktop/11.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-FllHAZ8DDCFSqhszVEJTWIWp2CXbXaVw81VQ9ZjAidiqtuA8+JsXstUHP8x5VLgWg4V1U+5g3YnYxslx/jZREw==",
+      "path": "avalonia.freedesktop/11.0.13",
+      "hashPath": "avalonia.freedesktop.11.0.13.nupkg.sha512"
+    },
+    "Avalonia.Native/11.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-E1OJisHMDObdHxJjoyXK968bbWJWWck+PJfL4ue61YsGSJOAoWDRNF3QuffsYmOiJh3QwhghMW+midvO9RUzig==",
+      "path": "avalonia.native/11.0.13",
+      "hashPath": "avalonia.native.11.0.13.nupkg.sha512"
+    },
+    "Avalonia.ReactiveUI/11.0.7": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-AEXvjzIDkEO3S2gbg3bjWM78xvgJt/jf+ptBguvY1wcgXIp1WZKR0rBfyQmElwkYAR7e2cbuTQzgsQrLLPGaDg==",
+      "path": "avalonia.reactiveui/11.0.7",
+      "hashPath": "avalonia.reactiveui.11.0.7.nupkg.sha512"
+    },
+    "Avalonia.Remote.Protocol/11.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xeFCuSPIPy5+590Hno4PGmqT8NBMo5PukGX55fJt07CflaNstmu1D0NcRJHK9hieV1grbVNNv53qfjik0757kQ==",
+      "path": "avalonia.remote.protocol/11.0.13",
+      "hashPath": "avalonia.remote.protocol.11.0.13.nupkg.sha512"
+    },
+    "Avalonia.Skia/11.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bTkl/QA5xUgTT/GYrL0+Cs1K3A0bye6i9M6K7N8ZeYWFkLcPi4jT3tQ7Bicknn/TyH6JCEEKpxNFquvnBpwwvg==",
+      "path": "avalonia.skia/11.0.13",
+      "hashPath": "avalonia.skia.11.0.13.nupkg.sha512"
+    },
+    "Avalonia.Themes.Fluent/11.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PyQ+L2Sbxz0MD4ODRo5Jd/LPKFns2g9wrs64s/yQeGmKTUOQVbW3+jXQOU+H5D2rQsgjcVc9O1dZXtzrToZcxg==",
+      "path": "avalonia.themes.fluent/11.0.13",
+      "hashPath": "avalonia.themes.fluent.11.0.13.nupkg.sha512"
+    },
+    "Avalonia.Themes.Simple/11.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-RqFSWsAP45nRaHhGU57mxF5vUVrIw6Oq0xbKPhvBy8GyYVsc9FZS6bkdDFFh4EhOyeuGTPUEsyMPDe+0OwPWSQ==",
+      "path": "avalonia.themes.simple/11.0.13",
+      "hashPath": "avalonia.themes.simple.11.0.13.nupkg.sha512"
+    },
+    "Avalonia.Win32/11.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MkutecAjnGR3Miu+phXw0+qFJd52KEaNRPPtrf4wUR0tFP5Y0QbQ5xPtzHAlGiRA5FBcqSnQb/WZLGXeHcWL4w==",
+      "path": "avalonia.win32/11.0.13",
+      "hashPath": "avalonia.win32.11.0.13.nupkg.sha512"
+    },
+    "Avalonia.X11/11.0.13": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-NUy5ZtqoURsLbk71B+sA3PY5PQ0BDE4z9V6HI+AWn7+KN1yOrLCZyBmccPADD37kuPyr6/sYvM4xWTcvOiU1fQ==",
+      "path": "avalonia.x11/11.0.13",
+      "hashPath": "avalonia.x11.11.0.13.nupkg.sha512"
+    },
+    "BruTile/5.0.6": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JsPmrvFy6rZFH8Q3nHSi+wu8og93hqmnzL+6EhiznHU42yB8LETgeZWPZCfSCUTdMP3JrnwxCQ1UUXYEHhaWww==",
+      "path": "brutile/5.0.6",
+      "hashPath": "brutile.5.0.6.nupkg.sha512"
+    },
+    "CommunityToolkit.Mvvm/8.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-F883u+B0AVUkRZS+VQBiZEJiqlGiiQhGA8Ejy1/Y8fl4ecBmSd+HYuDso0iiUhh+UxRDjp2aTQ7jGkuL2S4NrA==",
+      "path": "communitytoolkit.mvvm/8.2.0",
+      "hashPath": "communitytoolkit.mvvm.8.2.0.nupkg.sha512"
+    },
+    "DynamicData/7.9.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xFwVha7o3qUtVYxco5p+7Urcztc/m1gmaEUxOG0i7LNe+vfCfyb0ECAsT2FLm3zOPHb0g8s9qVu5LfPKfRNVng==",
+      "path": "dynamicdata/7.9.5",
+      "hashPath": "dynamicdata.7.9.5.nupkg.sha512"
+    },
+    "ExCSS/4.2.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SyeAfu2wL5247sipJoPUzQfjiwQtfSd8hN4IbgoyVcDx4PP6Dud4znwPRibWQzLtTlUxYYcbf5f4p+EfFC7KtQ==",
+      "path": "excss/4.2.3",
+      "hashPath": "excss.4.2.3.nupkg.sha512"
+    },
+    "HarfBuzzSharp/7.3.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Hq+5+gx10coOvuRgB13KBwiWxJq1QeYuhtVLbA01ZCWaugOnolUahF44KvrQTUUHDNk/C7HB6SMaebsZeOdhgg==",
+      "path": "harfbuzzsharp/7.3.0.3",
+      "hashPath": "harfbuzzsharp.7.3.0.3.nupkg.sha512"
+    },
+    "HarfBuzzSharp.NativeAssets.Linux/7.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-m6F2pEBTN0zTRgQ3caJQRGQkZZizZwHHCbu+rTv+gvwteNBOpqOLD5GE4dB9TFjNNpnyHXtfuMD86JuUra9UvA==",
+      "path": "harfbuzzsharp.nativeassets.linux/7.3.0",
+      "hashPath": "harfbuzzsharp.nativeassets.linux.7.3.0.nupkg.sha512"
+    },
+    "HarfBuzzSharp.NativeAssets.macOS/7.3.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-UAwIYnkbBTzBJv1Id8FijY/i8QiIepRemSXufU8fyzwWhYJdx4+ajG8yQUie5HW/uusbVLFSr26muSlJOFDgSw==",
+      "path": "harfbuzzsharp.nativeassets.macos/7.3.0.3",
+      "hashPath": "harfbuzzsharp.nativeassets.macos.7.3.0.3.nupkg.sha512"
+    },
+    "HarfBuzzSharp.NativeAssets.WebAssembly/7.3.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OpheDNp9a3nC6hWNACemWkNEXJ4tWP3Gw9bykw3FbyeEmU2nUDtLIp6VgNnjHAPRMgUs1Kl7m4gJpzVYwC7CZw==",
+      "path": "harfbuzzsharp.nativeassets.webassembly/7.3.0.3",
+      "hashPath": "harfbuzzsharp.nativeassets.webassembly.7.3.0.3.nupkg.sha512"
+    },
+    "HarfBuzzSharp.NativeAssets.Win32/7.3.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-RPxRXD16KtSs8Yxr2RK9Qs7AwyN9MlpqZIYs0AvfaJwl7RAtVhC0+u2f2SKwX0uMYYd3O98Z+OBA1sj6aWVKQA==",
+      "path": "harfbuzzsharp.nativeassets.win32/7.3.0.3",
+      "hashPath": "harfbuzzsharp.nativeassets.win32.7.3.0.3.nupkg.sha512"
+    },
+    "IconPacks.Avalonia/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nwuBx+aLvSDQfLPCtsqsMyYSSC0hiGRq5+CjzTX/oJ6RndSzDXGYYpk/EBPj2ve3ZeVy9bCQaAzZ1GpxSIZT8A==",
+      "path": "iconpacks.avalonia/1.2.0",
+      "hashPath": "iconpacks.avalonia.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.BootstrapIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+iLlES+jpy86/aDG3ZQKSaXiNYi2mwsZkj2Hf0H657hddRLH6S+nq8k9trx7ihuGucCrgZHqqu0VnAN2atF+sw==",
+      "path": "iconpacks.avalonia.bootstrapicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.bootstrapicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.BoxIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-f/b00dXJHk+MuyluNN0RqB3cIEcPFL+1BhSfpCf7CDpG0cTnNMhMbVAcL/EjuaCBG1z5DFbwcU8YgP2OgE1m9g==",
+      "path": "iconpacks.avalonia.boxicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.boxicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.CircumIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nZMchPwpvKDZiXLGzaMCwbHfk4pdrqhPwxnIHmQzoapyNuw+LGdvscw43igIPFNhSNfpy0JWj9bADx5HJ//eLw==",
+      "path": "iconpacks.avalonia.circumicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.circumicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.Codicons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CRcb5/qGOQE4d/gRAzz6Kqaey3kLrVoembN10OFEC1xh7INejDVEsQkqdg1tG8Cj0Exc8wTj66Unvbv1W0h9dg==",
+      "path": "iconpacks.avalonia.codicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.codicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.Coolicons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ikXGnNoEBQVINJBNqYrD1y5e2gwQa9X8X+BWzmTLqIMz+r11P6MatnTeRcrk0yZxeylM3+46s7Gh2EbRZFM+lw==",
+      "path": "iconpacks.avalonia.coolicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.coolicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.Core/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-l3Jp67c9U8SwHeqyEF6Y6SAIeMGpvftmYZzw/pvYpgf16N+QyNIYunHi7IbMXWz2bnJwJI25Extg86g3r8koHw==",
+      "path": "iconpacks.avalonia.core/1.2.0",
+      "hashPath": "iconpacks.avalonia.core.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.Entypo/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wXYfTrJzlgta6LPm0p9r8//Uuz3dyL1cxKyy8+YSNllw2ZZLPNfsuAKEj8vNQpPFdEPJksEUYiTLvvcwIuoiJQ==",
+      "path": "iconpacks.avalonia.entypo/1.2.0",
+      "hashPath": "iconpacks.avalonia.entypo.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.EvaIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-j6ZosOaAgXq5Ba96XpOjNTI1iILOwmGTNQp+kaNGDn7n+N2lIXHzCBSJZkhxIeKqzlK/wyeSHA9tyglJHdPA+w==",
+      "path": "iconpacks.avalonia.evaicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.evaicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.FeatherIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PnHqENJNfurdlpX5duRWNYvHkVqRDvQ3RDbrq8jStzo7HLRmpMTUc2fOer3l1XvTgwCSHBimcu/u1KzA4tonmg==",
+      "path": "iconpacks.avalonia.feathericons/1.2.0",
+      "hashPath": "iconpacks.avalonia.feathericons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.FileIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Dv6csune7Ugr2dS6oQ+jyPYaZwf2rQ+nLryBZJvmQw+3RGT5C512baDQCOXkFV/Y6ThSyI8K6fwC77Ky3YAsGg==",
+      "path": "iconpacks.avalonia.fileicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.fileicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.Fontaudio/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-DmHrDOR1PepCEfgf11/dZG3J0GoPOjZo9SD9SO0CQPSqqjggevQVpNwCnVPchKw3mju5eFdiOLJPjRq+Skpw3A==",
+      "path": "iconpacks.avalonia.fontaudio/1.2.0",
+      "hashPath": "iconpacks.avalonia.fontaudio.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.FontAwesome/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ss43cpuAuw9XhWKH8ZaRqNBl85V9+22o3z4Nl/mV4RMMDY6IDkk1K80IISnQvSgt9/zA/dHIelcZqolHcIwDBQ==",
+      "path": "iconpacks.avalonia.fontawesome/1.2.0",
+      "hashPath": "iconpacks.avalonia.fontawesome.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.FontAwesome5/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-fiB8/9RYgYpmGnizsskNobVIKI33xeO3tVABn+MrH33o/81+eYWXI5k8/ncfEn2U62mo1o3qBzLTb3o9uPdrXw==",
+      "path": "iconpacks.avalonia.fontawesome5/1.2.0",
+      "hashPath": "iconpacks.avalonia.fontawesome5.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.FontAwesome6/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-z/fwuuDqHaGBWRKbFeWvWSRXYrOV8TZ5SHfpfTsHwIpBM9rG/wXMVPiXsXQD7u6aFeG/D6upPLxsZJWVsdypNQ==",
+      "path": "iconpacks.avalonia.fontawesome6/1.2.0",
+      "hashPath": "iconpacks.avalonia.fontawesome6.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.Fontisto/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zcThL2jIEmX6esDlXWd5zHZ1QNX6T7vXbzjhlplQ7pGSZl+5/PVNalemD/6d0FanQmcz/ZOqPOh1gHoSC9kkkQ==",
+      "path": "iconpacks.avalonia.fontisto/1.2.0",
+      "hashPath": "iconpacks.avalonia.fontisto.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.ForkAwesome/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0535HFWGPkJA5kFaz/Xx9o/VBKm2dZp2GtvFeqhIzJtOhK9V0pYUaEsVsO1xUNPPWrjfR+dOdUg1gA+TQCXRIg==",
+      "path": "iconpacks.avalonia.forkawesome/1.2.0",
+      "hashPath": "iconpacks.avalonia.forkawesome.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.GameIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-yIYAIIMdoo9BXClfn8qOROuL7Kw2ZyrZpMNm5Qzm8lr+haHpc/qfa56jqiCqw11w/HK1HH2bHGqjNisWDoXxWQ==",
+      "path": "iconpacks.avalonia.gameicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.gameicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.Ionicons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Kk4gdY3oIlux/CrgxgyMsoCJsy+MuKCQ/qBBz5m3Z03ctMNAzs29TceT+/PbGYm6c7DJfQFK3tqI/1id+oa2Dw==",
+      "path": "iconpacks.avalonia.ionicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.ionicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.JamIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Ehd2NmH/mi1LRbtuQ9F+VcunfQX/ETyuTReTj9ogcXwQRVgfinkthX6r46uUqR7eSyGd0j2SQf+S1HWuoGu4rA==",
+      "path": "iconpacks.avalonia.jamicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.jamicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.KeyruneIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zPdKlqVpb/YuXz7Q09D3QweuJy28O0Uq7WQx1F9fmQV4zDNb/lYSLrHJfhnRzzFf8Ho5RO1+EYEIghxmL5Wrnw==",
+      "path": "iconpacks.avalonia.keyruneicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.keyruneicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.Lucide/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Xww85vZn2IEQ0+eOmWOWsz6cFVjVKGZecpHV/ZeOmAE5OY1b0nBm99jZp7mSIww2TYB3DqbmPzpYPGJrRGte3g==",
+      "path": "iconpacks.avalonia.lucide/1.2.0",
+      "hashPath": "iconpacks.avalonia.lucide.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.Material/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lgLmgJRt6YhF34BmVrF7Ekrz+GBaq83rea3s6FVQBKIOUCeGadRDrYpGny9Lug8CbnyJtlVhvWkOPLHefFaNSg==",
+      "path": "iconpacks.avalonia.material/1.2.0",
+      "hashPath": "iconpacks.avalonia.material.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.MaterialDesign/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-2yX1O0MieRY/RUavItsULa1ShWx2C3G/NpU2BUbRqsdvC0KByLS2MCSLEB7A9Ov0LP03YL41U0Pwl35TtjRUFA==",
+      "path": "iconpacks.avalonia.materialdesign/1.2.0",
+      "hashPath": "iconpacks.avalonia.materialdesign.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.MaterialLight/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VAlEOy2RoaildG+TfQvQGYTSkZHR8Ru75H3pd/4DdnJreyFFAiK2FBbGdh0V6wZBT4mJFBPoOREUdIqu1SM+AQ==",
+      "path": "iconpacks.avalonia.materiallight/1.2.0",
+      "hashPath": "iconpacks.avalonia.materiallight.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.MemoryIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-33ksQKfuAkL9Zwc3/sz5yTqUWEW1u0d4NL2y7SdPukCzPEJxzbpljfASJG4aQ0/7K9GBw4q95qGlDtKr9XlvnQ==",
+      "path": "iconpacks.avalonia.memoryicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.memoryicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.Microns/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-EjBUatfc553nYB8WoHC/yJ3PXvZ6TB3HQb4d7R9pZ679zR2UwqEWkewBKFq87F7prKFiBvZC8soIOENoVtEu/g==",
+      "path": "iconpacks.avalonia.microns/1.2.0",
+      "hashPath": "iconpacks.avalonia.microns.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.MingCuteIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-267RYZSDAPg2CjjGyrrMf6gF8zeSeK3U8McGPDDb0pn+syiB/RM9aSAHdoL9l1znp/lJ7JrlDPIVJWCkDvdFOw==",
+      "path": "iconpacks.avalonia.mingcuteicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.mingcuteicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.Modern/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nrBxcTY4L7mGmhJMtll0oUCKag/Ht4WlQICT6oVnwvjO+ZtWtOEUH8iZ0tOYPFxnITO0DbzlgOCbXEsOHgWJew==",
+      "path": "iconpacks.avalonia.modern/1.2.0",
+      "hashPath": "iconpacks.avalonia.modern.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.MynaUIIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CQroPVsdXRKFCKxpX4GoIQbV+MLCyTqBAmArHxnr2LcsRO4te0xuZHiaBR0PCMqGR39Dv2J7kVMKEEFbJxSgAQ==",
+      "path": "iconpacks.avalonia.mynauiicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.mynauiicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.Octicons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-HQqbCpwyRuOwtnu2hs7aufH0oEs4eNuwh3/D9CjlyLu5Xtt4ebZkCmflHBX9Oz1eN/8c6Wiyr4pfdtrx9DFKBQ==",
+      "path": "iconpacks.avalonia.octicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.octicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.PhosphorIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nteHZuMwDJwpXWawNotyCxxlGvgtiXxCvOCSj5mR5v/clZpRKnMZAedY1ojDMEyxWDlirZmAv0L90b4vazyryw==",
+      "path": "iconpacks.avalonia.phosphoricons/1.2.0",
+      "hashPath": "iconpacks.avalonia.phosphoricons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.PicolIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8U+a2yEXQu3hflvF2ivf4pd3d62EB+wLPZKn31wyuhjUtr/mp7u5lGI6/5Ja6Nw7aevp/5Imj1oVl6CFiOz+hA==",
+      "path": "iconpacks.avalonia.picolicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.picolicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.PixelartIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-w84UicrMTwH6LxVebju+eeXDRxdxx69asDfdEzk5VpqH7Qk5Yo/BLTLi3teiP3JCzznTFCwzuL/KeteXusvvKA==",
+      "path": "iconpacks.avalonia.pixelarticons/1.2.0",
+      "hashPath": "iconpacks.avalonia.pixelarticons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.RadixIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nkedyJ4ac3ZsInC4Y6h7KCRgE6X83facoXddboqbCV2pglMlCHpqOpBbgEt4/xkPtcxolvpOjVg0B8QNYbW2dQ==",
+      "path": "iconpacks.avalonia.radixicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.radixicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.RemixIcon/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-CU0G6AMuiXw9U1LiOf/UEooIxd16cQypk44+JbG8H/rNVKFgAwhRCJKbkN+zYYe/MaM/fw0VaTOhkYqEbRu5ew==",
+      "path": "iconpacks.avalonia.remixicon/1.2.0",
+      "hashPath": "iconpacks.avalonia.remixicon.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.RPGAwesome/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ad3oc5M36mzDQHKi7LeX7gNMKewY6QK/7JSxUOp/PIwpuJuenm7fRKEiGqkywixD87mGSZxL29H3DeXS8R9qrQ==",
+      "path": "iconpacks.avalonia.rpgawesome/1.2.0",
+      "hashPath": "iconpacks.avalonia.rpgawesome.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.SimpleIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-9zP1jVKHG1cYmKIEeb3IcK0OEeNQKD0Ldw+uXrt5Bls1xY/0KSVcyhDFcejcOOiwjNufs356eEFuEeYtcwjFlw==",
+      "path": "iconpacks.avalonia.simpleicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.simpleicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.Typicons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-6AudcDYMBqgf2xHIloxnnX6MFiszAneGv+qFlmw95R+vkapko80L2ZSFwviIfSle8mcXjk7pVlTknSaxtcqWhQ==",
+      "path": "iconpacks.avalonia.typicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.typicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.Unicons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8GogpnanIlyvJD5q/vxseE58Z+WPJ6zrJpd1+53cKWdlU2jxjkWSkIH2aWy0oEDDnR2b5v8D6Y2XxixXyxfe/w==",
+      "path": "iconpacks.avalonia.unicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.unicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.VaadinIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-jUjRyqjuC9FCeBuhcaYi33rExDO+U69o04D6eG7g8sFTbHzhpdfqJYnTe6pUiWti54dCmFP8pGYVgRZ05fhfkg==",
+      "path": "iconpacks.avalonia.vaadinicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.vaadinicons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.WeatherIcons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KpiJgWXyXRF0qk/MVfB0wZY3pVrBKAJCddp2j1nTuXKvdV2qEn6ursZGI12eLHrglGowMdm2A5pGhm7osHrBlw==",
+      "path": "iconpacks.avalonia.weathericons/1.2.0",
+      "hashPath": "iconpacks.avalonia.weathericons.1.2.0.nupkg.sha512"
+    },
+    "IconPacks.Avalonia.Zondicons/1.2.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-GKbYkW+NIM28j9/tkALHWtpLGrU8b7Qv3aHIUG0YH6Tyo3fveJesey2VJgjkH1hQBFUAQSKUAtAcI/H5W+urCg==",
+      "path": "iconpacks.avalonia.zondicons/1.2.0",
+      "hashPath": "iconpacks.avalonia.zondicons.1.2.0.nupkg.sha512"
+    },
+    "Mapsui/4.1.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-C+PueUr1PtjGtJ7JdHiZVF7lRfebr6jD1EhS1W0eq7rISFj51U5PGhflEeaocv1N3gJb7iqldrAbmX8GpY4+6A==",
+      "path": "mapsui/4.1.9",
+      "hashPath": "mapsui.4.1.9.nupkg.sha512"
+    },
+    "Mapsui.Avalonia/4.1.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-eU0Fm2GplC7wFOHVqXP30udAqU6ypNtsx1YvM/skzHxWr2PCdakTwowJAwL/cdNrrX3Qz5x2XGsOVSLRvc66yw==",
+      "path": "mapsui.avalonia/4.1.9",
+      "hashPath": "mapsui.avalonia.4.1.9.nupkg.sha512"
+    },
+    "Mapsui.Nts/4.1.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bnNKg/cIafxj1VenxjBiX3QWUradfisqvg88CQbO+X06y4GM1NsAQtY4Q8AspCC1R2cn1/mLzEJjASnRSAws7g==",
+      "path": "mapsui.nts/4.1.9",
+      "hashPath": "mapsui.nts.4.1.9.nupkg.sha512"
+    },
+    "Mapsui.Rendering.Skia/4.1.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XG+m+NR5pjyx/sZnqNFwVKVY/+aPOdk+i4Z3O/mttkkzulFAxOO1mX53/0L0bAAHh5DcemXUD8xhgPNV75NuQg==",
+      "path": "mapsui.rendering.skia/4.1.9",
+      "hashPath": "mapsui.rendering.skia.4.1.9.nupkg.sha512"
+    },
+    "Mapsui.Tiling/4.1.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-k3D3ERv7/S3vMRYpfviqzFtV98/aCae5bNdjwEKZne9eK1GXPZhp5c9wy29iXb6+DZyDAI1SRvEodIH2R2+bug==",
+      "path": "mapsui.tiling/4.1.9",
+      "hashPath": "mapsui.tiling.4.1.9.nupkg.sha512"
+    },
+    "MicroCom.Runtime/0.11.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-MEnrZ3UIiH40hjzMDsxrTyi8dtqB5ziv3iBeeU4bXsL/7NLSal9F1lZKpK+tfBRnUoDSdtcW3KufE4yhATOMCA==",
+      "path": "microcom.runtime/0.11.0",
+      "hashPath": "microcom.runtime.0.11.0.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.Analyzers/3.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ojG5pGAhTPmjxRGTNvuszO3H8XPZqksDwr9xLd4Ae/JBjZZdl6GuoLk7uLMf+o7yl5wO0TAqoWcEKkEWqrZE5g==",
+      "path": "microsoft.codeanalysis.analyzers/3.0.0",
+      "hashPath": "microsoft.codeanalysis.analyzers.3.0.0.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.Common/3.8.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-8YTZ7GpsbTdC08DITx7/kwV0k4SC6cbBAFqc13cOm5vKJZcEIAh51tNSyGSkWisMgYCr96B2wb5Zri1bsla3+g==",
+      "path": "microsoft.codeanalysis.common/3.8.0",
+      "hashPath": "microsoft.codeanalysis.common.3.8.0.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.CSharp/3.8.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-hKqFCUSk9TIMBDjiYMF8/ZfK9p9mzpU+slM73CaCHu4ctfkoqJGHLQhyT8wvrYsIg+ufrUWBF8hcJYmyr5rc5Q==",
+      "path": "microsoft.codeanalysis.csharp/3.8.0",
+      "hashPath": "microsoft.codeanalysis.csharp.3.8.0.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.CSharp.Scripting/3.8.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-+XVKzByNigzzvl7rGwpzFrkUbbekNUwdMW3EghcxmNRZd9aamNXxes3I/U0tYx1LTeHEQ5y/nzb7SiEmXBmzEA==",
+      "path": "microsoft.codeanalysis.csharp.scripting/3.8.0",
+      "hashPath": "microsoft.codeanalysis.csharp.scripting.3.8.0.nupkg.sha512"
+    },
+    "Microsoft.CodeAnalysis.Scripting.Common/3.8.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-lR8Mxg/4tnwzFyqJOD7wBoXbyDKEaMxRc0E9UWtHNGBiL1qBdYyVhXPmiOPUL44tUJeQwCOHAr554jRHGBQIcw==",
+      "path": "microsoft.codeanalysis.scripting.common/3.8.0",
+      "hashPath": "microsoft.codeanalysis.scripting.common.3.8.0.nupkg.sha512"
+    },
+    "Microsoft.CSharp/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-P+MBhIM0YX+JqROuf7i306ZLJEjQYA9uUyRDE+OqwUI5sh41e2ZbPQV3LfAPh+29cmceE1pUffXsGfR4eMY3KA==",
+      "path": "microsoft.csharp/4.3.0",
+      "hashPath": "microsoft.csharp.4.3.0.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection/8.0.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BmANAnR5Xd4Oqw7yQ75xOAYODybZQRzdeNucg7kS5wWKd2PNnMdYtJ2Vciy0QLylRmv42DGl5+AFL9izA6F1Rw==",
+      "path": "microsoft.extensions.dependencyinjection/8.0.1",
+      "hashPath": "microsoft.extensions.dependencyinjection.8.0.1.nupkg.sha512"
+    },
+    "Microsoft.Extensions.DependencyInjection.Abstractions/8.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3iE7UF7MQkCv1cxzCahz+Y/guQbTqieyxyaWKhrRO91itI9cOKO76OHeQDahqG4MmW5umr3CcCvGmK92lWNlbg==",
+      "path": "microsoft.extensions.dependencyinjection.abstractions/8.0.2",
+      "hashPath": "microsoft.extensions.dependencyinjection.abstractions.8.0.2.nupkg.sha512"
+    },
+    "Microsoft.Extensions.Logging.Abstractions/8.0.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-nroMDjS7hNBPtkZqVBbSiQaQjWRDxITI8Y7XnDs97rqG3EbzVTNLZQf7bIeUJcaHOV8bca47s1Uxq94+2oGdxA==",
+      "path": "microsoft.extensions.logging.abstractions/8.0.2",
+      "hashPath": "microsoft.extensions.logging.abstractions.8.0.2.nupkg.sha512"
+    },
+    "Microsoft.NETCore.Platforms/2.1.2": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mOJy3M0UN+LUG21dLGMxaWZEP6xYpQEpLuvuEQBaownaX4YuhH6NmNUlN9si+vNkAS6dwJ//N1O4DmLf2CikVg==",
+      "path": "microsoft.netcore.platforms/2.1.2",
+      "hashPath": "microsoft.netcore.platforms.2.1.2.nupkg.sha512"
+    },
+    "Microsoft.NETCore.Targets/1.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-aOZA3BWfz9RXjpzt0sRJJMjAscAUm3Hoa4UWAfceV9UTYxgwZ1lZt5nO2myFf+/jetYQo4uTP7zS8sJY67BBxg==",
+      "path": "microsoft.netcore.targets/1.1.0",
+      "hashPath": "microsoft.netcore.targets.1.1.0.nupkg.sha512"
+    },
+    "NetTopologySuite/2.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5/+2O2ADomEdUn09mlSigACdqvAf0m/pVPGtIPEPQWnyrVykYY0NlfXLIdkMgi41kvH9kNrPqYaFBTZtHYH7Xw==",
+      "path": "nettopologysuite/2.5.0",
+      "hashPath": "nettopologysuite.2.5.0.nupkg.sha512"
+    },
+    "NetTopologySuite.Features/2.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Iq+Ie9WZJj8Pyu3asHZ/UwZLim786QzWC0DmLEzFK2u3BeLHDK7iWfsYBLDb/RCBUql8VBmW6LMlsJ+LKUHduA==",
+      "path": "nettopologysuite.features/2.1.0",
+      "hashPath": "nettopologysuite.features.2.1.0.nupkg.sha512"
+    },
+    "NetTopologySuite.IO.GeoJSON4STJ/4.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Jdm9qBVDcHkrVn3fm3knw6pGu3Ggn31tGVRyIP1/5HSL+8EDPfUnEZF0+oVFBkOKR9tqu9aV2jmEX42Kq8F2Yw==",
+      "path": "nettopologysuite.io.geojson4stj/4.0.0",
+      "hashPath": "nettopologysuite.io.geojson4stj.4.0.0.nupkg.sha512"
+    },
+    "NetTopologySuite.IO.PostGis/2.1.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3W8XTFz8iP6GQ5jDXK1/LANHiU+988k1kmmuPWNKcJLpmSg6CvFpbTpz+s4+LBzkAp64wHGOldSlkSuzYfrIKA==",
+      "path": "nettopologysuite.io.postgis/2.1.0",
+      "hashPath": "nettopologysuite.io.postgis.2.1.0.nupkg.sha512"
+    },
+    "Npgsql/9.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-tPvY61CxOAWxNsKLEBg+oR646X4Bc8UmyQ/tJszL/7mEmIXQnnBhVJZrZEEUv0Bstu0mEsHZD5At3EO8zQRAYw==",
+      "path": "npgsql/9.0.3",
+      "hashPath": "npgsql.9.0.3.nupkg.sha512"
+    },
+    "Npgsql.NetTopologySuite/9.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4+bs4sJ18cSuVYp9mnACKPXx0HVQ6zqgNn00SSDn4OyGJ7qJnILT80y9S0uH0Ot9CzsLb1fN1zWBrwam81GdpA==",
+      "path": "npgsql.nettopologysuite/9.0.3",
+      "hashPath": "npgsql.nettopologysuite.9.0.3.nupkg.sha512"
+    },
+    "ReactiveUI/18.3.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0tclGtjrRPfA2gbjiM7O3DeNmo6/TpDn7CMN6jgzDrbgrnysM7oEzjGEeXbtXaOxH6kEf6RiMKWobZoSgbBXhQ==",
+      "path": "reactiveui/18.3.1",
+      "hashPath": "reactiveui.18.3.1.nupkg.sha512"
+    },
+    "ShimSkiaSharp/1.0.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-xIvruo8cU+APpa2v4cYYuWt8vml2oI8cxilJrozisgNniPn9ZSugluI93ld+R+R0SDLHvwakVgk9rH+os+2uCw==",
+      "path": "shimskiasharp/1.0.0.3",
+      "hashPath": "shimskiasharp.1.0.0.3.nupkg.sha512"
+    },
+    "SkiaSharp/2.88.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3MD5VHjXXieSHCleRLuaTXmL2pD0mB7CcOB1x2kA1I4bhptf4e3R27iM93264ZYuAq6mkUyX5XbcxnZvMJYc1Q==",
+      "path": "skiasharp/2.88.9",
+      "hashPath": "skiasharp.2.88.9.nupkg.sha512"
+    },
+    "SkiaSharp.HarfBuzz/2.88.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5lyjX04CSWTKFYMSNN6SMupV2qzYDr8W/u8S3ZEkr+Sg3kOi0YE06EOqG0tzn/YPBID89xam4L3rz3hUUKOGEQ==",
+      "path": "skiasharp.harfbuzz/2.88.9",
+      "hashPath": "skiasharp.harfbuzz.2.88.9.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.Linux/2.88.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-cWSaJKVPWAaT/WIn9c8T5uT/l4ETwHxNJTkEOtNKjphNo8AW6TF9O32aRkxqw3l8GUdUo66Bu7EiqtFh/XG0Zg==",
+      "path": "skiasharp.nativeassets.linux/2.88.9",
+      "hashPath": "skiasharp.nativeassets.linux.2.88.9.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.macOS/2.88.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Nv5spmKc4505Ep7oUoJ5vp3KweFpeNqxpyGDWyeEPTX2uR6S6syXIm3gj75dM0YJz7NPvcix48mR5laqs8dPuA==",
+      "path": "skiasharp.nativeassets.macos/2.88.9",
+      "hashPath": "skiasharp.nativeassets.macos.2.88.9.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.WebAssembly/2.88.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kt06RccBHSnAs2wDYdBSfsjIDbY3EpsOVqnlDgKdgvyuRA8ZFDaHRdWNx1VHjGgYzmnFCGiTJBnXFl5BqGwGnA==",
+      "path": "skiasharp.nativeassets.webassembly/2.88.9",
+      "hashPath": "skiasharp.nativeassets.webassembly.2.88.9.nupkg.sha512"
+    },
+    "SkiaSharp.NativeAssets.Win32/2.88.9": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-wb2kYgU7iy84nQLYZwMeJXixvK++GoIuECjU4ECaUKNuflyRlJKyiRhN1MAHswvlvzuvkrjRWlK0Za6+kYQK7w==",
+      "path": "skiasharp.nativeassets.win32/2.88.9",
+      "hashPath": "skiasharp.nativeassets.win32.2.88.9.nupkg.sha512"
+    },
+    "Splat/14.4.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-Z1Mncnzm9pNIaIbZ/EWH6x5ESnKsmAvu8HP4StBRw+yhz0lzE7LCbt22TNTPaFrYLYbYCbGQIc/61yuSnpLidg==",
+      "path": "splat/14.4.1",
+      "hashPath": "splat.14.4.1.nupkg.sha512"
+    },
+    "Svg.Custom/1.0.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QjbtwFhnv7cxf3GkRBMe9fjwJ8NmD/q+f2UdNQa5lO6MypYxi9p93gb58koTaQvUvVzO6/tM7Zx/KFwnD6Fblg==",
+      "path": "svg.custom/1.0.0.3",
+      "hashPath": "svg.custom.1.0.0.3.nupkg.sha512"
+    },
+    "Svg.Model/1.0.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JumLfSlV4bg5d+RO4zxW7yGx6eCqqJtAZ3VJHJA3QlH/lJvBc3kSQrNv/p9TF7atl56CR4wD14+DQ591Rnh6sg==",
+      "path": "svg.model/1.0.0.3",
+      "hashPath": "svg.model.1.0.0.3.nupkg.sha512"
+    },
+    "Svg.Skia/1.0.0.3": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-W786IMogol+VImiN6KgANvrZAprQ2Cb5UcaUFgCzwc4OXRxq/fviy1SyIU/X7svNmcWAq+ijzBKkgBQMVFtAhQ==",
+      "path": "svg.skia/1.0.0.3",
+      "hashPath": "svg.skia.1.0.0.3.nupkg.sha512"
+    },
+    "System.Collections/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3Dcj85/TBdVpL5Zr+gEEBUuFe2icOnLalmEh9hfck1PTYbbyWuZgh4fmm2ysCLTrqLQw6t3TgTyJ+VLp+Qb+Lw==",
+      "path": "system.collections/4.3.0",
+      "hashPath": "system.collections.4.3.0.nupkg.sha512"
+    },
+    "System.Collections.Immutable/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-FXkLXiK0sVVewcso0imKQoOxjoPAj42R8HtjjbSjVPAzwDfzoyoznWxgA3c38LDbN9SJux1xXoXYAhz98j7r2g==",
+      "path": "system.collections.immutable/5.0.0",
+      "hashPath": "system.collections.immutable.5.0.0.nupkg.sha512"
+    },
+    "System.ComponentModel.Annotations/4.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-UxYQ3FGUOtzJ7LfSdnYSFd7+oEv6M8NgUatatIN2HxNtDdlcvFAf+VIq4Of9cDMJEJC0aSRv/x898RYhB4Yppg==",
+      "path": "system.componentmodel.annotations/4.5.0",
+      "hashPath": "system.componentmodel.annotations.4.5.0.nupkg.sha512"
+    },
+    "System.Diagnostics.Debug/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-ZUhUOdqmaG5Jk3Xdb8xi5kIyQYAA4PnTNlHx1mu9ZY3qv4ELIdKbnL/akbGaKi2RnNUWaZsAs31rvzFdewTj2g==",
+      "path": "system.diagnostics.debug/4.3.0",
+      "hashPath": "system.diagnostics.debug.4.3.0.nupkg.sha512"
+    },
+    "System.Dynamic.Runtime/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-SNVi1E/vfWUAs/WYKhE9+qlS6KqK0YVhnlT0HQtr8pMIA8YX3lwy3uPMownDwdYISBdmAF/2holEIldVp85Wag==",
+      "path": "system.dynamic.runtime/4.3.0",
+      "hashPath": "system.dynamic.runtime.4.3.0.nupkg.sha512"
+    },
+    "System.Globalization/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-kYdVd2f2PAdFGblzFswE4hkNANJBKRmsfa2X5LG2AcWE1c7/4t0pYae1L8vfZ5xvE2nK/R9JprtToA61OSHWIg==",
+      "path": "system.globalization/4.3.0",
+      "hashPath": "system.globalization.4.3.0.nupkg.sha512"
+    },
+    "System.IO/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-3qjaHvxQPDpSOYICjUoTsmoq5u6QJAFRUITgeT/4gqkF1bajbSmb1kwSxEA8AHlofqgcKJcM8udgieRNhaJ5Cg==",
+      "path": "system.io/4.3.0",
+      "hashPath": "system.io.4.3.0.nupkg.sha512"
+    },
+    "System.IO.Pipelines/6.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-mXX66shZ4xLlI3vNLaJ0lt8OIZdmXTvIqXRdQX5HLVGSkLhINLsVhyZuX2UdRFnOGkqnwmMUs40pIIQ7mna4+A==",
+      "path": "system.io.pipelines/6.0.0",
+      "hashPath": "system.io.pipelines.6.0.0.nupkg.sha512"
+    },
+    "System.Linq/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5DbqIUpsDp0dFftytzuMmc0oeMdQwjcP/EWxsksIz/w1TcFRkZ3yKKz0PqiYFMmEwPSWw+qNVqD7PJ889JzHbw==",
+      "path": "system.linq/4.3.0",
+      "hashPath": "system.linq.4.3.0.nupkg.sha512"
+    },
+    "System.Linq.Expressions/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-PGKkrd2khG4CnlyJwxwwaWWiSiWFNBGlgXvJpeO0xCXrZ89ODrQ6tjEWS/kOqZ8GwEOUATtKtzp1eRgmYNfclg==",
+      "path": "system.linq.expressions/4.3.0",
+      "hashPath": "system.linq.expressions.4.3.0.nupkg.sha512"
+    },
+    "System.Memory/4.5.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-XIWiDvKPXaTveaB7HVganDlOCRoj03l+jrwNvcge/t8vhGYKvqV+dMv6G4SAX2NoNmN0wZfVPTAlFwZcZvVOUw==",
+      "path": "system.memory/4.5.5",
+      "hashPath": "system.memory.4.5.5.nupkg.sha512"
+    },
+    "System.Numerics.Vectors/4.5.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QQTlPTl06J/iiDbJCiepZ4H//BVraReU4O4EoRw1U02H5TLUIT7xn3GnDp9AXPSlJUDyFs4uWjWafNX6WrAojQ==",
+      "path": "system.numerics.vectors/4.5.0",
+      "hashPath": "system.numerics.vectors.4.5.0.nupkg.sha512"
+    },
+    "System.ObjectModel/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-bdX+80eKv9bN6K4N+d77OankKHGn6CH711a6fcOpMQu2Fckp/Ft4L/kW9WznHpyR0NRAvJutzOMHNNlBGvxQzQ==",
+      "path": "system.objectmodel/4.3.0",
+      "hashPath": "system.objectmodel.4.3.0.nupkg.sha512"
+    },
+    "System.Reactive/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-erBZjkQHWL9jpasCE/0qKAryzVBJFxGHVBAvgRN1bzM0q2s1S4oYREEEL0Vb+1kA/6BKb5FjUZMp5VXmy+gzkQ==",
+      "path": "system.reactive/5.0.0",
+      "hashPath": "system.reactive.5.0.0.nupkg.sha512"
+    },
+    "System.Reflection/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-KMiAFoW7MfJGa9nDFNcfu+FpEdiHpWgTcS2HdMpDvt9saK3y/G4GwprPyzqjFH9NTaGPQeWNHU+iDlDILj96aQ==",
+      "path": "system.reflection/4.3.0",
+      "hashPath": "system.reflection.4.3.0.nupkg.sha512"
+    },
+    "System.Reflection.Emit/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-228FG0jLcIwTVJyz8CLFKueVqQK36ANazUManGaJHkO0icjiIypKW7YLWLIWahyIkdh5M7mV2dJepllLyA1SKg==",
+      "path": "system.reflection.emit/4.3.0",
+      "hashPath": "system.reflection.emit.4.3.0.nupkg.sha512"
+    },
+    "System.Reflection.Emit.ILGeneration/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-59tBslAk9733NXLrUJrwNZEzbMAcu8k344OYo+wfSVygcgZ9lgBdGIzH/nrg3LYhXceynyvTc8t5/GD4Ri0/ng==",
+      "path": "system.reflection.emit.ilgeneration/4.3.0",
+      "hashPath": "system.reflection.emit.ilgeneration.4.3.0.nupkg.sha512"
+    },
+    "System.Reflection.Emit.Lightweight/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-oadVHGSMsTmZsAF864QYN1t1QzZjIcuKU3l2S9cZOwDdDueNTrqq1yRj7koFfIGEnKpt6NjpL3rOzRhs4ryOgA==",
+      "path": "system.reflection.emit.lightweight/4.3.0",
+      "hashPath": "system.reflection.emit.lightweight.4.3.0.nupkg.sha512"
+    },
+    "System.Reflection.Extensions/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-rJkrJD3kBI5B712aRu4DpSIiHRtr6QlfZSQsb0hYHrDCZORXCFjQfoipo2LaMUHoT9i1B7j7MnfaEKWDFmFQNQ==",
+      "path": "system.reflection.extensions/4.3.0",
+      "hashPath": "system.reflection.extensions.4.3.0.nupkg.sha512"
+    },
+    "System.Reflection.Metadata/5.0.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5NecZgXktdGg34rh1OenY1rFNDCI8xSjFr+Z4OU4cU06AQHUdRnIIEeWENu3Wl4YowbzkymAIMvi3WyK9U53pQ==",
+      "path": "system.reflection.metadata/5.0.0",
+      "hashPath": "system.reflection.metadata.5.0.0.nupkg.sha512"
+    },
+    "System.Reflection.Primitives/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-5RXItQz5As4xN2/YUDxdpsEkMhvw3e6aNveFXUn4Hl/udNTCNhnKp8lT9fnc3MhvGKh1baak5CovpuQUXHAlIA==",
+      "path": "system.reflection.primitives/4.3.0",
+      "hashPath": "system.reflection.primitives.4.3.0.nupkg.sha512"
+    },
+    "System.Reflection.TypeExtensions/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-7u6ulLcZbyxB5Gq0nMkQttcdBTx57ibzw+4IOXEfR+sXYQoHvjW5LTLyNr8O22UIMrqYbchJQJnos4eooYzYJA==",
+      "path": "system.reflection.typeextensions/4.3.0",
+      "hashPath": "system.reflection.typeextensions.4.3.0.nupkg.sha512"
+    },
+    "System.Resources.ResourceManager/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-/zrcPkkWdZmI4F92gL/TPumP98AVDu/Wxr3CSJGQQ+XN6wbRZcyfSKVoPo17ilb3iOr0cCRqJInGwNMolqhS8A==",
+      "path": "system.resources.resourcemanager/4.3.0",
+      "hashPath": "system.resources.resourcemanager.4.3.0.nupkg.sha512"
+    },
+    "System.Runtime/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-JufQi0vPQ0xGnAczR13AUFglDyVYt4Kqnz1AZaiKZ5+GICq0/1MH/mO/eAJHt/mHW1zjKBJd7kV26SrxddAhiw==",
+      "path": "system.runtime/4.3.0",
+      "hashPath": "system.runtime.4.3.0.nupkg.sha512"
+    },
+    "System.Runtime.CompilerServices.Unsafe/4.7.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zOHkQmzPCn5zm/BH+cxC1XbUS3P4Yoi3xzW7eRgVpDR2tPGSzyMZ17Ig1iRkfJuY0nhxkQQde8pgePNiA7z7TQ==",
+      "path": "system.runtime.compilerservices.unsafe/4.7.1",
+      "hashPath": "system.runtime.compilerservices.unsafe.4.7.1.nupkg.sha512"
+    },
+    "System.Runtime.Extensions/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-guW0uK0fn5fcJJ1tJVXYd7/1h5F+pea1r7FLSOz/f8vPEqbR2ZAknuRDvTQ8PzAilDveOxNjSfr0CHfIQfFk8g==",
+      "path": "system.runtime.extensions/4.3.0",
+      "hashPath": "system.runtime.extensions.4.3.0.nupkg.sha512"
+    },
+    "System.Runtime.Handles/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-OKiSUN7DmTWeYb3l51A7EYaeNMnvxwE249YtZz7yooT4gOZhmTjIn48KgSsw2k2lYdLgTKNJw/ZIfSElwDRVgg==",
+      "path": "system.runtime.handles/4.3.0",
+      "hashPath": "system.runtime.handles.4.3.0.nupkg.sha512"
+    },
+    "System.Runtime.InteropServices/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-uv1ynXqiMK8mp1GM3jDqPCFN66eJ5w5XNomaK2XD+TuCroNTLFGeZ+WCmBMcBDyTFKou3P6cR6J/QsaqDp7fGQ==",
+      "path": "system.runtime.interopservices/4.3.0",
+      "hashPath": "system.runtime.interopservices.4.3.0.nupkg.sha512"
+    },
+    "System.Text.Encoding/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-BiIg+KWaSDOITze6jGQynxg64naAPtqGHBwDrLaCtixsa5bKiR8dpPOHA7ge3C0JJQizJE+sfkz1wV+BAKAYZw==",
+      "path": "system.text.encoding/4.3.0",
+      "hashPath": "system.text.encoding.4.3.0.nupkg.sha512"
+    },
+    "System.Text.Encoding.CodePages/4.5.1": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-4J2JQXbftjPMppIHJ7IC+VXQ9XfEagN92vZZNoG12i+zReYlim5dMoXFC1Zzg7tsnKDM7JPo5bYfFK4Jheq44w==",
+      "path": "system.text.encoding.codepages/4.5.1",
+      "hashPath": "system.text.encoding.codepages.4.5.1.nupkg.sha512"
+    },
+    "System.Text.Json/8.0.5": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-0f1B50Ss7rqxXiaBJyzUu9bWFOO2/zSlifZ/UNMdiIpDYe4cY4LQQicP4nirK1OS31I43rn062UIJ1Q9bpmHpg==",
+      "path": "system.text.json/8.0.5",
+      "hashPath": "system.text.json.8.0.5.nupkg.sha512"
+    },
+    "System.Threading/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-VkUS0kOBcUf3Wwm0TSbrevDDZ6BlM+b/HRiapRFWjM5O0NS0LviG0glKmFK+hhPDd1XFeSdU1GmlLhb2CoVpIw==",
+      "path": "system.threading/4.3.0",
+      "hashPath": "system.threading.4.3.0.nupkg.sha512"
+    },
+    "System.Threading.Tasks/4.3.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-LbSxKEdOUhVe8BezB/9uOGGppt+nZf6e1VFyw6v3DN6lqitm0OSn2uXMOdtP0M3W4iMcqcivm2J6UgqiwwnXiA==",
+      "path": "system.threading.tasks/4.3.0",
+      "hashPath": "system.threading.tasks.4.3.0.nupkg.sha512"
+    },
+    "System.Threading.Tasks.Extensions/4.5.4": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-zteT+G8xuGu6mS+mzDzYXbzS7rd3K6Fjb9RiZlYlJPam2/hU7JCBZBVEcywNuR+oZ1ncTvc/cq0faRr3P01OVg==",
+      "path": "system.threading.tasks.extensions/4.5.4",
+      "hashPath": "system.threading.tasks.extensions.4.5.4.nupkg.sha512"
+    },
+    "Tmds.DBus.Protocol/0.15.0": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QVo/Y39nTYcCKBqrZuwHjXdwaky0yTQPIT3qUTEEK2MZfDtZWrJ2XyZ59zH8LBgB2fL5cWaTuP2pBTpGz/GeDQ==",
+      "path": "tmds.dbus.protocol/0.15.0",
+      "hashPath": "tmds.dbus.protocol.0.15.0.nupkg.sha512"
+    },
+    "Topten.RichTextKit/0.4.166": {
+      "type": "package",
+      "serviceable": true,
+      "sha512": "sha512-QJiqzi31Cd/QrinlAKvqiqIe0GOLijCcBCnLDHYXpOsJ5CmV4VtbUNAZ4a5VErhlInwX4gkMVsfb1ZRR8o1fdA==",
+      "path": "topten.richtextkit/0.4.166",
+      "hashPath": "topten.richtextkit.0.4.166.nupkg.sha512"
+    }
+  }
+}
